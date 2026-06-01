@@ -1,0 +1,10 @@
+torch>=2.0.0
+transformers>=4.40.0
+wandb
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+gradio
+huggingface_hub
