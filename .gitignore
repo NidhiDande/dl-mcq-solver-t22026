@@ -1,18 +1,5 @@
-# Model weights (too large for GitHub)
 *.pt
-*.bin
-*.safetensors
-
-# W&B local files
-wandb/
-
-# Python cache
+*.pkl
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
-
-# Kaggle
-*.csv.zip
-
-# Mac files
-.DS_Store
+wandb/
